@@ -1,0 +1,2 @@
+"""Web RAG application package."""
+

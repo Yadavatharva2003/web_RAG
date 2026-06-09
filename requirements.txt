@@ -1,0 +1,48 @@
+# Core LangChain
+langchain==0.3.27
+langchain-community==0.3.29
+langchain-text-splitters==0.3.9
+langchain-qdrant==0.2.1
+langchain-huggingface==0.3.1
+
+# LangGraph
+langgraph==0.6.6
+
+# Vector Database
+qdrant-client==1.15.1
+
+# Embeddings
+sentence-transformers==5.1.0
+transformers==4.55.4
+torch==2.8.0
+rank-bm25==0.2.2
+
+# Crawl4AI
+crawl4ai==0.7.3
+
+# Ollama
+ollama==0.5.3
+
+# API
+fastapi==0.116.1
+uvicorn[standard]==0.35.0
+
+# Configuration
+pydantic-settings==2.10.1
+
+# Environment Variables
+python-dotenv==1.1.1
+
+# Utilities
+requests==2.32.5
+tqdm==4.67.1
+
+# Future document support
+pypdf==6.0.0
+docx2txt==0.9
+
+# HTML parsing (sometimes useful alongside Crawl4AI)
+beautifulsoup4==4.13.5
+lxml>=5.3,<6.0
+
+FlagEmbedding>=1.3.5
